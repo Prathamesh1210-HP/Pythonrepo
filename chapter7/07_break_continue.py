@@ -3,6 +3,7 @@ for i in range(100):
         break # exit the loop right now
     print(i)
 
+print("\n")
 
 for i in range(100):
     if(i == 34):

@@ -14,5 +14,6 @@ def sum(n):
         return 1
     return sum(n-1) + n
 n = int(input("Enter the number: "))
-print(sum(4))
+
+print(sum(n))
 
